@@ -152,3 +152,10 @@ If you use Rigorously in your research workflow:
 ## License
 
 MIT
+
+
+## Contributors
+
+- Thanks to all contributors!
+
+Last updated: 2026-03-22
